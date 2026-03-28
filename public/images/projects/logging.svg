@@ -1,0 +1,50 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect width="800" height="400" fill="#0a0a14"/>
+
+  <defs>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff06" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="400" fill="url(#grid2)"/>
+
+  <!-- Global account (before) -->
+  <rect x="60" y="60" width="160" height="80" rx="8" stroke="#ef444460" stroke-width="1" fill="#ef444408"/>
+  <text x="140" y="95" text-anchor="middle" fill="#f8717180" font-size="11" font-family="monospace">Global Account</text>
+  <text x="140" y="115" text-anchor="middle" fill="#f8717160" font-size="9" font-family="monospace">1.35M req/hr</text>
+
+  <!-- Arrow -->
+  <path d="M 260 100 L 340 100" stroke="#ffffff20" stroke-width="1.5"/>
+  <polygon points="340,100 332,95 332,105" fill="#ffffff20"/>
+  <text x="300" y="90" text-anchor="middle" fill="#ffffff30" font-size="9" font-family="monospace">migration</text>
+
+  <!-- Regional accounts (after) -->
+  <rect x="380" y="30" width="140" height="55" rx="6" stroke="#3b82f640" stroke-width="1" fill="#3b82f608"/>
+  <text x="450" y="55" text-anchor="middle" fill="#60a5fa" font-size="10" font-family="monospace">Region us-east-1</text>
+  <text x="450" y="72" text-anchor="middle" fill="#60a5fa80" font-size="8" font-family="monospace">3.5K req/hr</text>
+
+  <rect x="380" y="100" width="140" height="55" rx="6" stroke="#3b82f640" stroke-width="1" fill="#3b82f608"/>
+  <text x="450" y="125" text-anchor="middle" fill="#60a5fa" font-size="10" font-family="monospace">Region us-west-2</text>
+  <text x="450" y="142" text-anchor="middle" fill="#60a5fa80" font-size="8" font-family="monospace">3.5K req/hr</text>
+
+  <rect x="380" y="170" width="140" height="55" rx="6" stroke="#3b82f640" stroke-width="1" fill="#3b82f608"/>
+  <text x="450" y="195" text-anchor="middle" fill="#60a5fa" font-size="10" font-family="monospace">Region eu-west-1</text>
+  <text x="450" y="212" text-anchor="middle" fill="#60a5fa80" font-size="8" font-family="monospace">3.5K req/hr</text>
+
+  <!-- More dots -->
+  <text x="450" y="250" text-anchor="middle" fill="#ffffff20" font-size="14" font-family="monospace">...</text>
+
+  <rect x="380" y="270" width="140" height="55" rx="6" stroke="#3b82f640" stroke-width="1" fill="#3b82f608"/>
+  <text x="450" y="295" text-anchor="middle" fill="#60a5fa" font-size="10" font-family="monospace">Region ap-south-1</text>
+  <text x="450" y="312" text-anchor="middle" fill="#60a5fa80" font-size="8" font-family="monospace">3.5K req/hr</text>
+
+  <!-- Stats -->
+  <text x="620" y="100" fill="#10b981" font-size="20" font-family="monospace" font-weight="bold">386x</text>
+  <text x="620" y="120" fill="#10b98180" font-size="10" font-family="monospace">load reduction</text>
+
+  <text x="620" y="180" fill="#10b981" font-size="20" font-family="monospace" font-weight="bold">20+</text>
+  <text x="620" y="200" fill="#10b98180" font-size="10" font-family="monospace">regional accounts</text>
+
+  <text x="620" y="260" fill="#10b981" font-size="20" font-family="monospace" font-weight="bold">5 hrs</text>
+  <text x="620" y="280" fill="#10b98180" font-size="10" font-family="monospace">saved per month</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect width="800" height="400" fill="#0a0a14"/>
+
+  <!-- Grid background -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff06" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="400" fill="url(#grid)"/>
+
+  <!-- Central IAM Role node -->
+  <circle cx="400" cy="120" r="45" stroke="#3b82f6" stroke-width="1.5" fill="#3b82f608"/>
+  <text x="400" y="115" text-anchor="middle" fill="#60a5fa" font-size="14" font-family="monospace">IAM</text>
+  <text x="400" y="132" text-anchor="middle" fill="#60a5fa" font-size="11" font-family="monospace">Role</text>
+
+  <!-- Rotate arrow -->
+  <path d="M 450 105 A 55 55 0 0 1 450 135" stroke="#10b981" stroke-width="2" fill="none"/>
+  <polygon points="450,135 445,127 455,127" fill="#10b981"/>
+  <text x="470" y="122" fill="#10b98180" font-size="9" font-family="monospace">hourly rotation</text>
+
+  <!-- Shard nodes -->
+  <circle cx="200" cy="300" r="35" stroke="#8b5cf6" stroke-width="1" fill="#8b5cf608"/>
+  <text x="200" y="296" text-anchor="middle" fill="#a78bfa" font-size="11" font-family="monospace">Shard</text>
+  <text x="200" y="310" text-anchor="middle" fill="#a78bfa" font-size="9" font-family="monospace">Region A</text>
+
+  <circle cx="400" cy="320" r="35" stroke="#8b5cf6" stroke-width="1" fill="#8b5cf608"/>
+  <text x="400" y="316" text-anchor="middle" fill="#a78bfa" font-size="11" font-family="monospace">Shard</text>
+  <text x="400" y="330" text-anchor="middle" fill="#a78bfa" font-size="9" font-family="monospace">Region B</text>
+
+  <circle cx="600" cy="300" r="35" stroke="#8b5cf6" stroke-width="1" fill="#8b5cf608"/>
+  <text x="600" y="296" text-anchor="middle" fill="#a78bfa" font-size="11" font-family="monospace">Shard</text>
+  <text x="600" y="310" text-anchor="middle" fill="#a78bfa" font-size="9" font-family="monospace">Region C</text>
+
+  <!-- Connection lines -->
+  <line x1="400" y1="165" x2="200" y2="265" stroke="#3b82f620" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="400" y1="165" x2="400" y2="285" stroke="#3b82f620" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="400" y1="165" x2="600" y2="265" stroke="#3b82f620" stroke-width="1" stroke-dasharray="6 4"/>
+
+  <!-- Lock icons on connections -->
+  <circle cx="300" cy="215" r="8" fill="#10b98120" stroke="#10b981" stroke-width="0.5"/>
+  <text x="300" y="218" text-anchor="middle" fill="#10b981" font-size="8">&#x1F512;</text>
+
+  <circle cx="400" cy="225" r="8" fill="#10b98120" stroke="#10b981" stroke-width="0.5"/>
+  <circle cx="500" cy="215" r="8" fill="#10b98120" stroke="#10b981" stroke-width="0.5"/>
+</svg>
